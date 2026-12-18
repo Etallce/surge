@@ -1,7 +1,8 @@
-# NAME: Crypto Exchanges
-# DESC: Binance / Bitget / Bybit / Kraken / Gate.io
-# UPDATED: 2026-12-18
-# USAGE (Surge 6): RULE-SET,https://raw.githubusercontent.com/Etallce/surge/refs/heads/main/trading.list,加密货币
+# ==========================================
+# Crypto Exchanges - Surge RULE-SET
+# Binance / Bitget / Bybit / Kraken
+# Gate.io / OKX / Coinbase
+# ==========================================
 
 # ===== Binance =====
 DOMAIN-SUFFIX,binance.com
@@ -12,21 +13,34 @@ DOMAIN-SUFFIX,binance.cloud
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,binance.sh
-DOMAIN-SUFFIX,binance.charity
+DOMAIN-SUFFIX,binance.us
+DOMAIN-SUFFIX,binance.im
+DOMAIN-SUFFIX,binance.net
+DOMAIN-SUFFIX,binance.co
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancefuture.com
+DOMAIN-SUFFIX,binancecnt.com
 DOMAIN-SUFFIX,bnbstatic.com
 DOMAIN-SUFFIX,bnbchain.org
 DOMAIN-SUFFIX,bnb.com
+DOMAIN-SUFFIX,bntrace.com
 
 # ===== Bitget =====
 DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,bitget.fit
 DOMAIN-SUFFIX,bitget.site
 DOMAIN-SUFFIX,bitget.tech
+DOMAIN-SUFFIX,bitget.app
+DOMAIN-SUFFIX,bitget.info
+DOMAIN-SUFFIX,bitget.org
+DOMAIN-SUFFIX,bitget.vip
+DOMAIN-SUFFIX,bitget.io
+DOMAIN-SUFFIX,bitgetapi.com
 DOMAIN-SUFFIX,bitgetapps.com
 DOMAIN-SUFFIX,bgstatic.com
 DOMAIN-SUFFIX,bitgetwallet.com
+DOMAIN-SUFFIX,bitkeep.com
+DOMAIN-SUFFIX,bitkeep.org
 
 # ===== Bybit =====
 DOMAIN-SUFFIX,bybit.com
@@ -34,19 +48,68 @@ DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bybit.eu
 DOMAIN-SUFFIX,bybit.nl
 DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.hk
+DOMAIN-SUFFIX,bybit.tr
+DOMAIN-SUFFIX,bybit.cloud
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybit-aws.com
+DOMAIN-SUFFIX,bybitapi.com
 DOMAIN-SUFFIX,bycsi.com
 DOMAIN-SUFFIX,bytick.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,bybit.ae
+DOMAIN-SUFFIX,bybit.id
+DOMAIN-SUFFIX,bybitgeorgia.ge
+DOMAIN-SUFFIX,bybit-tr.com
+DOMAIN-SUFFIX,manepa.jp
+DOMAIN-SUFFIX,spark-fintech.com
 
 # ===== Kraken =====
 DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,kraken.app
+DOMAIN-SUFFIX,kraken.io
 DOMAIN-SUFFIX,kraken.support
+DOMAIN-SUFFIX,krakenapi.com
+DOMAIN-SUFFIX,krkn.io
 DOMAIN-SUFFIX,cryptofacilities.com
+DOMAIN-SUFFIX,payward.com
 
 # ===== Gate.io =====
 DOMAIN-SUFFIX,gate.io
 DOMAIN-SUFFIX,gate.com
+DOMAIN-SUFFIX,gate.ac
+DOMAIN-SUFFIX,gate.tv
 DOMAIN-SUFFIX,gateio.ws
+DOMAIN-SUFFIX,gateio.live
+DOMAIN-SUFFIX,gateio.pro
+DOMAIN-SUFFIX,gateio.org
+DOMAIN-SUFFIX,gateio.net
 DOMAIN-SUFFIX,gateapi.io
 DOMAIN-SUFFIX,gateimg.com
-DOMAIN-SUFFIX,gatedata.org
 DOMAIN-SUFFIX,gatenode.cc
+DOMAIN-SUFFIX,gateweb3.com
+DOMAIN-SUFFIX,gateweb3.io
+
+# ===== OKX =====
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,okx.cab
+DOMAIN-SUFFIX,okx.ac
+DOMAIN-SUFFIX,okx.dev
+DOMAIN-SUFFIX,okx-dns.com
+DOMAIN-SUFFIX,okx-dns1.com
+DOMAIN-SUFFIX,okx-dns2.com
+DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,okcoin.com
+DOMAIN-SUFFIX,okg.com
+DOMAIN-SUFFIX,okx-api.com
+
+# ===== Coinbase =====
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,cb.id
+DOMAIN-SUFFIX,cbhq.net
+DOMAIN-SUFFIX,cbstatic.com
+DOMAIN-SUFFIX,coinbaseassets.com
+DOMAIN-SUFFIX,coinbasecloud.com
+DOMAIN-SUFFIX,coinbasepro.com
+DOMAIN-SUFFIX,base.org
