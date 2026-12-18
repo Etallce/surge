@@ -1,7 +1,7 @@
 # NAME: Brokers & Market Data
 # DESC: Schwab / thinkorswim / IBKR / 非小号 / TradingView
 # UPDATED: 2026-12-18
-# USAGE (Surge 6): RULE-SET,https://你的地址/trading.list,Crypto
+# USAGE (Surge 6): RULE-SET,https://raw.githubusercontent.com/Etallce/surge/refs/heads/main/trading.list,加密货币
 
 # ===== Charles Schwab =====
 DOMAIN-SUFFIX,schwab.com
