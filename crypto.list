@@ -1,7 +1,7 @@
 # NAME: Crypto Exchanges
 # DESC: Binance / Bitget / Bybit / Kraken / Gate.io
 # UPDATED: 2026-12-18
-# USAGE (Surge 6): RULE-SET,https://你的地址/crypto.list,Crypto
+# USAGE (Surge 6): RULE-SET,https://raw.githubusercontent.com/Etallce/surge/refs/heads/main/trading.list,加密货币
 
 # ===== Binance =====
 DOMAIN-SUFFIX,binance.com
