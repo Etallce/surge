@@ -1,0 +1,52 @@
+# NAME: Crypto Exchanges
+# DESC: Binance / Bitget / Bybit / Kraken / Gate.io
+# UPDATED: 2026-12-18
+# USAGE (Surge 6): RULE-SET,https://你的地址/crypto.list,Crypto
+
+# ===== Binance =====
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.me
+DOMAIN-SUFFIX,binance.org
+DOMAIN-SUFFIX,binance.cc
+DOMAIN-SUFFIX,binance.cloud
+DOMAIN-SUFFIX,binance.vision
+DOMAIN-SUFFIX,binance.info
+DOMAIN-SUFFIX,binance.sh
+DOMAIN-SUFFIX,binance.charity
+DOMAIN-SUFFIX,binanceapi.com
+DOMAIN-SUFFIX,binancefuture.com
+DOMAIN-SUFFIX,bnbstatic.com
+DOMAIN-SUFFIX,bnbchain.org
+DOMAIN-SUFFIX,bnb.com
+
+# ===== Bitget =====
+DOMAIN-SUFFIX,bitget.com
+DOMAIN-SUFFIX,bitget.fit
+DOMAIN-SUFFIX,bitget.site
+DOMAIN-SUFFIX,bitget.tech
+DOMAIN-SUFFIX,bitgetapps.com
+DOMAIN-SUFFIX,bgstatic.com
+DOMAIN-SUFFIX,bitgetwallet.com
+
+# ===== Bybit =====
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.nl
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,bytick.com
+
+# ===== Kraken =====
+DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,kraken.support
+DOMAIN-SUFFIX,cryptofacilities.com
+
+# ===== Gate.io =====
+DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gate.com
+DOMAIN-SUFFIX,gateio.ws
+DOMAIN-SUFFIX,gateapi.io
+DOMAIN-SUFFIX,gateimg.com
+DOMAIN-SUFFIX,gatedata.org
+DOMAIN-SUFFIX,gatenode.cc

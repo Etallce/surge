@@ -1,0 +1,36 @@
+# NAME: Brokers & Market Data
+# DESC: Schwab / thinkorswim / IBKR / 非小号 / TradingView
+# UPDATED: 2026-12-18
+# USAGE (Surge 6): RULE-SET,https://你的地址/trading.list,Crypto
+
+# ===== Charles Schwab =====
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwab.net
+DOMAIN-SUFFIX,schwabapi.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,charlesschwab.com
+
+# ===== thinkorswim (TD Ameritrade 旧域名仍在使用) =====
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,tdameritrade.com
+
+# ===== Interactive Brokers (IBKR) =====
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,interactivebrokers.com.hk
+DOMAIN-SUFFIX,interactivebrokers.co.uk
+DOMAIN-SUFFIX,interactivebrokers.ca
+DOMAIN-SUFFIX,interactivebrokers.com.au
+DOMAIN-SUFFIX,interactivebrokers.ie
+DOMAIN-SUFFIX,interactivebrokers.co.in
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN-SUFFIX,ibkr.info
+DOMAIN-SUFFIX,ibkrcampus.com
+
+# ===== 非小号 =====
+DOMAIN-SUFFIX,feixiaohao.com
+DOMAIN-SUFFIX,feixiaohao.co
+DOMAIN-SUFFIX,fxhapp.com
+
+# ===== TradingView =====
+DOMAIN-SUFFIX,tradingview.com
+DOMAIN-SUFFIX,tradingview-widget.com
